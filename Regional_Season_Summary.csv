@@ -1,0 +1,5 @@
+"season","n_provinces","mean_Tmax_sen_dec","mean_Tmin_sen_dec","mean_DTR_sen_dec","mean_A_season_dec","n_nocturnal_dom","n_sig_Tmin_p05","n_sig_Tmax_p05"
+"DJF",9,0.415,0.234,0.187,-0.181,0,2,8
+"MAM",9,0.397,0.379,0.014,-0.018,2,9,7
+"JJA",9,0.515,0.625,-0.09,0.11,9,9,9
+"SON",9,0.469,0.501,-0.013,0.032,3,9,9

@@ -1,0 +1,6 @@
+"Category","Rank1_Province","Rank1_Value","Rank2_Province"
+"Fastest Daytime Warming (Tmax Sen)","Mardin","0.483 C/dec","Diyarbakir"
+"Fastest Nocturnal Warming (Tmin Sen)","Sirnak","0.449 C/dec","Siirt"
+"Strongest DTR Decrease (DTR Sen)","Adiyaman","-0.056 C/dec","Siirt"
+"Fastest Warm-Night Surge (TN90p Sen)","Sirnak","3.381 %d/dec","Siirt"
+"Highest Nocturnal Asymmetry (A = Sen[Tmin] - Sen[Tmax])","Adiyaman","0.043 C/dec","Sanliurfa"
